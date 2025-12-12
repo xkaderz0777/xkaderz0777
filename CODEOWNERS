@@ -1,0 +1,43 @@
+# Global ownership
+* @maintainers/team-leads
+
+# Code review requirements
+*.ts @maintainers/backend-team
+*.tsx @maintainers/frontend-team
+*.js @maintainers/backend-team
+*.json @maintainers/devops-team
+
+# Infrastructure
+/infra/ @maintainers/devops-team
+/docker-compose.yml @maintainers/devops-team
+Dockerfile* @maintainers/devops-team
+
+# API specific
+/apps/api/ @maintainers/backend-team
+/packages/shared/ @maintainers/backend-team @maintainers/frontend-team
+
+# Frontend specific
+/apps/web/ @maintainers/frontend-team
+
+# Workers
+/apps/workers/ @maintainers/backend-team
+
+# CI/CD and GitHub workflows
+/.github/ @maintainers/devops-team
+*.yml @maintainers/devops-team
+*.yaml @maintainers/devops-team
+
+# Documentation
+*.md @maintainers/documentation-team
+/README.md @maintainers/documentation-team
+CONTRIBUTING.md @maintainers/documentation-team
+
+# Environment and configuration
+.env* @maintainers/devops-team
+package.json @maintainers/devops-team
+pnpm-lock.yaml @maintainers/devops-team
+
+# Review requirements for sensitive files
+package.json @maintainers/team-leads @maintainers/devops-team
+*.env* @maintainers/security-team
+**/secret* @maintainers/security-team
